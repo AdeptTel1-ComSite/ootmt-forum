@@ -119,6 +119,7 @@
 
     view.appendChild(win('C:\\FORUM\\RULES.TXT', [
       h('p', null, ['Please do not submit illegal content, spam, illicit content, or links to said content.']),
+      h('p', null, ['The solicitation of funds is not allowed.']),
       h('p', null, ['A GitHub account is required to use this forum. Users who violate these rules will be reported and removed.']),
       h('p', 'thanks', ['Thank you.'])
     ], 'win--rules'));
